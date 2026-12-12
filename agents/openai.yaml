@@ -1,0 +1,4 @@
+interface:
+  display_name: "苏格拉底思维议会"
+  short_description: "一次追问一个关键问题，梳理科研选题、机理假设、实验设计与审稿争议"
+  default_prompt: "用 $socratic-thinking-council 帮我理清研究思路。先听我的判断，再一次只追问一个关键问题。"
